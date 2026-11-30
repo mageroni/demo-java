@@ -308,6 +308,8 @@ Find the options for Secret Scanning and Push Protection and make sure they are 
 
 Find yourself a secret that matches any of the [supported secrets](https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns#supported-secrets) and try to commit the value to the Repo. You could commit it to any file! Refer to the previous activities to refresh how Edit and Commit a change. 
 
+This is a test secret: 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
+
 If you received an error, you've done it right!!
 
 If you didn't receive an error, this may be why:
