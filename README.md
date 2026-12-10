@@ -245,6 +245,8 @@ Click on the security alert and notice that it details when the fix was made, by
 <summary>Prevent new Alerts in a Pull Request</summary>
 <p>
 
+qIZ4LOFwHUWSXzua516JyRpNG0z93UiQTkkkA3PsZJWmGzHTtYpNqwNMNzFQE6jQFO9TWaJFYyuV+AStpO3+WQ==
+
 #### Create Pull Request from new feature Branch
 
 Now that we have setup CodeQL Analysis and have fix a security alert, we can try to introduce an alert into a Pull Request.
